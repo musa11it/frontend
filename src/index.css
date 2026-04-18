@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply antialiased overflow-x-hidden font-body text-gray-900;
+  }
+}
+
+@layer components {
+  .input {
+    @apply w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 text-gray-900 placeholder-gray-500 text-base
+           focus:outline-none focus:ring-2 focus:ring-sohoza-500/50 focus:border-sohoza-500;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-xl bg-sohoza-500 text-white font-semibold
+           hover:bg-sohoza-600 transition-colors;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-xl border-2 border-sohoza-500 text-sohoza-600
+           font-semibold hover:bg-sohoza-50 transition-colors;
+  }
+  .section-title {
+    @apply font-display text-3xl sm:text-4xl font-bold tracking-tight;
+  }
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5;
+  }
+}
+
+/* Hide scrollbar but keep scroll for nav */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Animation stagger */
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
